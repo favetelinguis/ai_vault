@@ -1,0 +1,17 @@
+{
+  "name": "pi-ai-vault",
+  "private": true,
+  "type": "module",
+  "keywords": ["pi-package", "ai-vault", "notes"],
+  "pi": {
+    "extensions": ["./.pi/extensions"],
+    "skills": ["./.pi/skills"],
+    "prompts": ["./.pi/prompts"],
+    "themes": ["./.pi/themes"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "typebox": "*"
+  }
+}
